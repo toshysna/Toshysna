@@ -2,6 +2,6 @@
 - All about me: https://linktr.ee/toshysna
 - 📫 How to reach me:  appraiser.appraiser247@passinbox.com
 
-# https://toshysna.github.io/Toshysna-Hub/
+# https://toshysna.dev/
 # https://www.n1tier.com/
 # https://toshysna.github.io/Space-snake
