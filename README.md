@@ -4,4 +4,4 @@
 
 # https://toshysna.dev/
 # https://www.n1tier.com/
-# https://toshysna.github.io/Space-snake
+# https://etoiledujeu.mistivia.fr/
